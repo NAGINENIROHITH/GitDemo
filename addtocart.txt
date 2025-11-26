@@ -1,0 +1,3 @@
+this module is used to add products to the cart
+it is being developing and also we are adding new features
+
